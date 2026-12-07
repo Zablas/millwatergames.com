@@ -11,7 +11,7 @@ export default function CapyGrovePrivacy() {
   return (
     <main>
       <h1>Privacy Policy &mdash; CapyGrove</h1>
-      <p className="meta">Last updated: 10 November 2026</p>
+      <p className="meta">Last updated: 7 December 2026</p>
 
       <p className="lead">
         CapyGrove is a mobile game published by Millwater Games. This policy explains
@@ -105,9 +105,9 @@ export default function CapyGrovePrivacy() {
         <tbody>
           <tr>
             <td><strong>Google AdMob</strong> (Google)</td>
-            <td>Device and app information, IP address, and how you interact with ads. The
-              game never asks for permission to track you, so the ads have no access to
-              your advertising identifier.</td>
+            <td>Device and app information, IP address, and how you interact with ads. Your
+              device&apos;s advertising identifier only if you allow tracking when the game
+              asks (see below).</td>
             <td>To show ads, measure them, and prevent fraud. This is the only part of the
               game that involves advertising data.</td>
           </tr>
@@ -148,8 +148,13 @@ export default function CapyGrovePrivacy() {
         <strong>Privacy options</strong> button in the game's Settings, shown wherever the
         consent form applies, which reopens the same form. On Android you can also reset your Advertising ID, or opt out of
         ad personalisation entirely, in your device settings under{" "}
-        <em>Settings &rarr; Google &rarr; Ads</em>. On iPhone the game has no access to your
-        advertising identifier.
+        <em>Settings &rarr; Google &rarr; Ads</em>.
+      </p>
+      <p>
+        On iPhone the game asks whether it may track you (Apple&apos;s App Tracking Transparency), after Google&apos;s consent form where that applies. If you allow it, Google&apos;s Mobile Ads SDK also receives your device&apos;s advertising identifier and may use it to personalise ads; if you ask the game not to track, it does not receive it, and the ads are shown without it. The game is the same either way. You can change your answer at any time in your iPhone&apos;s <em>Settings &rarr; Privacy &amp; Security &rarr; Tracking</em>.
+      </p>
+      <p>
+        If an ad seems inappropriate, the <strong>Report an ad</strong> button in the game&apos;s Settings on iPhone opens an email to us, so we can block it.
       </p>
 
       <h2>In-app purchases</h2>
@@ -173,9 +178,9 @@ export default function CapyGrovePrivacy() {
         Settings. The remaining permissions in the app, including the advertising ID
         permission and Google's Privacy Sandbox permissions, are added automatically by
         the Google advertising and Play Services libraries. The game does not request
-        access to your location, camera, microphone or contacts. On iPhone the only
-        permission it can ask for is adding a photo to Photos, when you choose to save
-        one.
+        access to your location, camera, microphone or contacts. On iPhone it can ask
+        for two permissions: whether it may track you for ads, as described above, and
+        adding a photo to Photos, when you choose to save one.
       </p>
 
       <h2>Children</h2>
