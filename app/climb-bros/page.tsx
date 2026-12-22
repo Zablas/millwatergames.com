@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 // and its privacy link must be the same URL as the consent screen's privacy policy.
 export const metadata: Metadata = {
   title: "Climb Bros — Millwater Games",
-  description: "Climb Bros: a cartoon climbing game for one to four friends. Climb a new tower every run and bring the colour back.",
+  description: "Climb Bros: a cartoon climbing game for one to four friends. Climb a new tower every run and bring the colour back, or take on a snowy mountain.",
   alternates: { canonical: "/climb-bros" },
 };
 
@@ -22,15 +22,17 @@ export default function ClimbBrosHome() {
       <p className="lead">
         A climbing game for one to four friends, drawn like a 1930s rubber-hose cartoon. Climb a new
         tower every run, floor by floor, beat the ink creatures that seal each way up, and bring the
-        colour back to a world gone grey.
+        colour back to a world gone grey. Or ride a funicular up a mountain in winter, and climb where
+        its track can't take you.
       </p>
 
       <h2>The game</h2>
       <ul>
         <li><strong>Climb for real.</strong> Grab the bricks, lunge for the next hold and rest on a ledge before your stamina runs out. Slippery walls, hot pipes and ladders change how every shaft climbs.</li>
-        <li><strong>A new tower every run.</strong> Every floor is made fresh, and there is always a way up. Today's tower is the same for everyone that day.</li>
+        <li><strong>A new climb every run.</strong> Every floor and every slope is made fresh, and there is always a way up. Today's tower and today's mountain are the same for everyone that day.</li>
         <li><strong>Ink creatures and bosses.</strong> Mallets, pies, slingshots and seltzer against the ink, and a boss at the top of every tower: The Boiler, The Maestro, The Clockwork King and Mister Matinee.</li>
         <li><strong>Four towers, linked by funiculars.</strong> Ride the cable car to the next tower while bats attack it: man its guns, mend what breaks, and free the pulley when it jams.</li>
+        <li><strong>The Big Freeze.</strong> The mountain is a climb of its own: four legs of track to the summit, four bosses from The Icebox to Old Man Winter, blizzards and avalanches. Keep the stove burning, stand close together, and thaw out a friend who freezes.</li>
         <li><strong>The colour comes back</strong> as you climb and fight, until the whole tower is in colour again.</li>
       </ul>
 
@@ -49,9 +51,8 @@ export default function ClimbBrosHome() {
 
       <h2>Privacy</h2>
       <p>
-        The game shows no ads, sells nothing inside the game and has no analytics. Read the{" "}
-        <a href="/climb-bros/privacy">privacy policy</a> to see what playing together shares, and with
-        whom.
+        The game shows no ads, sells nothing inside the game and has no analytics of its own. Read the{" "}
+        <a href="/climb-bros/privacy">privacy policy</a> to see what the game shares, and with whom.
       </p>
 
       <footer>
