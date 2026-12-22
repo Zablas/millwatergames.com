@@ -49,7 +49,7 @@ Changing an address means changing it in every place below as well.
 | `/star-tap` | Play Console → Star Tap → Store settings → Website |
 | `/star-tap/privacy` | Play Console → Star Tap → App content → Privacy policy; AdMob → Privacy & messaging → Star Tap's privacy policy URL |
 | `/climb-bros` | Google Cloud → Branding → Application home page (Climb Bros); Play Console → Climb Bros → Store settings → Website, once it is there |
-| `/climb-bros/privacy` | Google Cloud → Branding → Application privacy policy link (Climb Bros); Play Console → Climb Bros → App content → Privacy policy, once it is there |
+| `/climb-bros/privacy` | Climb Bros' in-game Settings, Your account and the page before a first online game (from 1.1.1; a change needs a new game build); Google Cloud → Branding → Application privacy policy link (Climb Bros); Play Console → Climb Bros → App content → Privacy policy, once it is there |
 | `/climb-bros/privacy#delete` | Play Console → Climb Bros → App content → Data safety → Delete account URL, once it is there |
 | `/block-puzzle` | Play Console → Falling Block Match Puzzle → Store settings → Website (AdMob reads its host for app-ads.txt); Google Cloud → Branding → Application home page (its Play Games project); both once they are there |
 | `/block-puzzle/privacy` | Play Console → Falling Block Match Puzzle → App content → Privacy policy; AdMob → Privacy & messaging → its privacy policy URL; Google Cloud → Branding → Application privacy policy link (its Play Games project); all once they are there |

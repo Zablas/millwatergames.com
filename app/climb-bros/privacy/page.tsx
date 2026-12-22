@@ -187,14 +187,16 @@ export default function ClimbBrosPrivacy() {
           <tr>
             <td>Your saved runs, settings, player name, the tips and the opening stories you have seen,
               what your player wears, your best climb of each day's tower and each day's mountain, the
-              Ascensions you have unlocked, when and how often the game asked you for a rating, and the
-              number this installation keeps</td>
+              Ascensions you have unlocked, when and how often the game asked you for a rating, the number
+              this installation keeps and, from version 1.1.1, the one your online account's runs are
+              saved under</td>
             <td>Your device</td>
             <td>Until you delete them, clear the game's storage or uninstall it. For each name you play
               under, and for your online account, one run of the tower and one of the mountain are saved
-              at a time; each is forgotten when it is won, lost or given up for a new one. A run saved
-              under a name or an account you no longer use can stay until you clear the game's storage
-              or uninstall it.</td>
+              at a time; each is forgotten when it is won, lost or given up for a new one. From version
+              1.1.1, if your online account on this device changes, the runs saved with it go along to the
+              new one. A run saved under a name or an account you no longer use can stay until you clear
+              the game's storage or uninstall it.</td>
           </tr>
           <tr>
             <td>The achievements you have earned and how far you are towards the others</td>
@@ -272,8 +274,8 @@ export default function ClimbBrosPrivacy() {
           <tr>
             <td>Emails you send us, feedback and reports about players included</td>
             <td>Our mailbox</td>
-            <td>As long as we need them to answer you or to act on a report; a deletion request is kept as
-              the record that it was carried out.</td>
+            <td>As long as we need them to answer you or to act on a report. An email asking us to delete
+              your account is kept for a year, as the record that we did, and then deleted.</td>
           </tr>
         </tbody>
       </table>
@@ -307,8 +309,10 @@ export default function ClimbBrosPrivacy() {
         wears, your best climb of each day's tower and each day's mountain, the Ascensions you have
         unlocked, the achievements you have earned and how far you are towards the others (enemies
         beaten, metres climbed, coins collected and the like), when the game last asked you for a
-        rating, how often it has and whether it may ask again, and a random number that identifies this
-        installation of the game to the others' games.
+        rating, how often it has and whether it may ask again, a random number that identifies this
+        installation of the game to the others' games, and, from version 1.1.1, the number your online
+        account's runs are saved under, so that the game finds them before you are online and after that
+        account changes.
       </p>
       <p>
         Once you have opened Play online, your device also keeps the anonymous ID that Epic made for it,
@@ -417,6 +421,10 @@ export default function ClimbBrosPrivacy() {
 
       <h2 id="sharing">Sharing, rating and feedback</h2>
       <p>
+        Except for <strong>INVITE A FRIEND</strong>, the game has what this section describes from
+        version 1.1.1.
+      </p>
+      <p>
         <strong>Share the game</strong>, in the game's Settings, opens your device's share sheet with a
         short text and the game's Google Play address. <strong>INVITE A FRIEND</strong>, in an online
         game, opens it with a link that holds that game's code. You choose where they go; the game
@@ -433,7 +441,9 @@ export default function ClimbBrosPrivacy() {
         app. It already holds the game's version, your phone's system version and its model, so we can
         tell what you were playing on; you see all of it and choose whether to send it. If you do, we
         receive your email address and what you wrote, and use them only to read your feedback and
-        reply.
+        reply. <strong>Delete this account</strong>, on the game's page Your account, opens an email in
+        the same way, with your account's ID in it. We use it only to delete the account and to tell you
+        so, and keep it for a year as the record that we did.
       </p>
 
       <h2>What other players see</h2>
@@ -472,13 +482,31 @@ export default function ClimbBrosPrivacy() {
 
       <h2 id="delete">Keeping and deleting your data</h2>
       <p>
-        <strong>To delete your Climb Bros account</strong> and the data tied to it, email{" "}
+        <strong>To delete your Climb Bros account</strong> and the data tied to it, open Play together,
+        Play online and Your account in the game (from version 1.1.1), and press{" "}
+        <strong>Delete this account</strong>. That opens an email to us in your own mail app, with your
+        account's ID in it, which is how we find the account. Or write to{" "}
         <a href="mailto:millwatergames@gmail.com?subject=Delete%20my%20Climb%20Bros%20account">millwatergames@gmail.com</a>{" "}
-        with the subject “Delete my Climb Bros account”. We delete it within one month and tell you when
-        it is done. Your email address doesn't tell us which account is yours, so we may write back to
-        ask for what we need to find it. <em>Forget this account</em>, in the game's online menu, takes
-        your Google account and this device off it at once, but doesn't delete it. What else you can
-        delete, and what stays, is listed here:
+        yourself, with the subject “Delete my Climb Bros account” and that ID, which the same page of
+        the game shows. We delete the account within one month and tell you when it is done.
+      </p>
+      <p>
+        An earlier version of the game doesn't show the ID. Update the game first, or write to us without
+        the ID and we will tell you how to find it.
+      </p>
+      <p>
+        Once you have sent us the ID, press <em>Forget this account</em> on every device you play on: you
+        go on with a new account there; the old one can't be used online while it is being deleted. Until
+        then, don't press it, and don't clear the game's storage or uninstall the game, because the ID is
+        lost with them. If you no longer have it, but had signed in with Google and have not forgotten
+        the account, signing in again in the game shows it. Otherwise write to us all the same; but your
+        email address doesn't tell us which account is yours, and without the ID we may not be able to
+        find it.
+      </p>
+      <p>
+        <em>Forget this account</em>, on the same page (in an earlier version, on the page Play online),
+        takes your Google account and this device off the account at once, but doesn't delete it. What
+        else you can delete, and what stays, is listed here:
       </p>
       <ul>
         <li><strong>On your device:</strong> uninstall the game, or clear its storage in your device's app settings.</li>
@@ -487,6 +515,8 @@ export default function ClimbBrosPrivacy() {
         <li><strong>The players you block:</strong> the game's settings unblock everyone.</li>
         <li><strong>Reports and restrictions:</strong> deleted with your account when we delete it at
           your request.</li>
+        <li><strong>Your email asking for it:</strong> we keep it for a year, as the record that we
+          deleted the account, and then delete it.</li>
         <li><strong>Google Play Games:</strong> your achievements, times and saved progress are part of
           your Play Games profile; delete it in the Play Games app's settings.</li>
         <li><strong>Google:</strong> remove Climb Bros' access to your Google account at{" "}
