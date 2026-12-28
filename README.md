@@ -18,6 +18,7 @@ free plan). Every push to `main` deploys.
 | Falling Block Match Puzzle | https://millwatergames.com/block-puzzle | `app/block-puzzle/page.tsx` |
 | Falling Block Match Puzzle's privacy policy | https://millwatergames.com/block-puzzle/privacy | `app/block-puzzle/privacy/page.tsx` |
 | CapyGrove's privacy policy | https://millwatergames.com/capygrove/privacy | `app/capygrove/privacy/page.tsx` |
+| Sixfold's privacy policy | https://millwatergames.com/sixfold/privacy | `app/sixfold/privacy/page.tsx` |
 | Priced Out | https://millwatergames.com/priced-out | `app/priced-out/page.tsx` (written in the game's repo, `site/`) |
 | Priced Out's privacy policy | https://millwatergames.com/priced-out/privacy | `app/priced-out/privacy/page.tsx` (written in the game's repo, `site/`) |
 | AdMob's app-ads.txt | https://millwatergames.com/app-ads.txt | `public/app-ads.txt` |
@@ -55,6 +56,7 @@ Changing an address means changing it in every place below as well.
 | `/block-puzzle/privacy` | Play Console → Falling Block Match Puzzle → App content → Privacy policy; AdMob → Privacy & messaging → its privacy policy URL; Google Cloud → Branding → Application privacy policy link (its Play Games project); all once they are there |
 | `/block-puzzle/privacy#delete` | Play Console → Falling Block Match Puzzle → App content → Data safety → Delete data URL |
 | `/capygrove/privacy` | CapyGrove's in-game Settings → Privacy policy (a change needs a new game build); Play Console → CapyGrove → App content → Privacy policy; AdMob → Privacy & messaging → the `CapyGrove GDPR` message (both apps); App Store Connect → CapyGrove → App Privacy → Privacy Policy URL (published with the next app version); Google Cloud → Branding → Application privacy policy link (its Play Games project) |
+| `/sixfold/privacy` | Sixfold's in-game Settings → Privacy & Play Games → Privacy policy (a change needs a new game build); AdMob → Privacy & messaging → the `Sixfold GDPR` message; Play Console → Sixfold → App content → Privacy policy, once it is there |
 | `/priced-out` | Play Console → Priced Out → Store settings → Website (AdMob reads its host for app-ads.txt); Google Cloud → Branding → Application home page (its Play Games project); both once they are there |
 | `/priced-out/privacy` | Priced Out's in-game Settings → Privacy → The full policy (a change needs a new game build); Play Console → Priced Out → App content → Privacy policy, AdMob → Privacy & messaging → its privacy policy URL, and Google Cloud → Branding → Application privacy policy link (its Play Games project); all once they are there |
 | `/priced-out/privacy#delete` | Play Console → Priced Out → App content → Data safety → Delete data URL, if it asks for one |
