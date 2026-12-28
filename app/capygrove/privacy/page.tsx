@@ -11,7 +11,7 @@ export default function CapyGrovePrivacy() {
   return (
     <main>
       <h1>Privacy Policy &mdash; CapyGrove</h1>
-      <p className="meta">Last updated: 7 December 2026</p>
+      <p className="meta">Last updated: 28 December 2026</p>
 
       <p className="lead">
         CapyGrove is a mobile game published by Millwater Games. This policy explains
@@ -47,8 +47,10 @@ export default function CapyGrovePrivacy() {
       <h2>Your photos</h2>
       <p>
         Photos stay inside the game unless you choose to save one to your phone's
-        gallery. On iPhone the game then asks for permission to add it to Photos; it
-        cannot read your existing photos. Photos are never uploaded by the game.
+        gallery or to share it. When you save one on iPhone, the game asks for permission
+        to add it to Photos; it cannot read your existing photos. When you share one, your
+        phone's own share menu opens, and the photo goes to the app you pick there, with a
+        short text that links to CapyGrove's page. Photos are never uploaded by the game.
       </p>
 
       <h2>Google services used in the game on Android</h2>
