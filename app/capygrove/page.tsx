@@ -4,7 +4,7 @@ const googlePlay = "https://play.google.com/store/apps/details?id=com.millwaterg
 const appStore = "https://apps.apple.com/app/id6829492871";
 
 const title = "CapyGrove: Logic Puzzles";
-const description = "Place capybaras using the board clues in this calm, cozy logic puzzle game!";
+const description = "Use the clues to give every capybara a buddy in this cozy logic puzzle game!";
 const graphic = {
   url: "https://millwatergames.com/capygrove/feature-graphic.png",
   width: 1024,
