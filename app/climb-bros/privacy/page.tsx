@@ -84,8 +84,8 @@ export default function ClimbBrosPrivacy() {
         <li><strong>What the game records as you play:</strong> your saved runs, your settings, the tips
           and the opening stories you have seen, what your player wears, your best climb of each day's
           tower and each day's mountain, the Ascensions you have unlocked, the achievements you have
-          earned and how far you are towards the others, when the game last asked you for a rating and
-          how often it has, the code of the last online game you were in and when you were last in it,
+          earned and how far you are towards the others, your rating reminder settings (below),
+          the code of the last online game you were in and when you were last in it,
           that you have agreed to the terms for playing online, and a random number that this
           installation of the game keeps.</li>
         <li><strong>What other players report:</strong> other players can report you, choosing a reason,
@@ -139,9 +139,10 @@ export default function ClimbBrosPrivacy() {
           players send, and may place a restriction on an account that breaks the terms for playing
           online, which keeps it out of the games Quick join finds. When you use Quick join, the game
           asks Epic whether your account has such a restriction.</li>
-        <li><strong>To ask you for a rating three times at most:</strong> your device keeps when the game
-          last asked, how often it has, and that it should not ask again once you opened its page on
-          Google Play or the App Store, or told it so.</li>
+        <li><strong>Rating reminders:</strong> on Android the game keeps when and how often it asked
+          for a rating, so it asks at most three times. It stops when you tell it to or tap the rating link.
+          On iPhone the game never asks. It keeps only a local mark if you tap Rate the game in Settings,
+          not whether you left a rating.</li>
         <li><strong>To read what you write to us,</strong> and to answer you.</li>
       </ul>
       <p>
@@ -217,7 +218,7 @@ export default function ClimbBrosPrivacy() {
           <tr>
             <td>Your saved runs, settings, player name, the tips and the opening stories you have seen,
               what your player wears, your best climb of each day's tower and each day's mountain, the
-              Ascensions you have unlocked, when and how often the game asked you for a rating, the number
+              Ascensions you have unlocked, your rating reminder settings, the number
               this installation keeps and, from version 1.1.1, the one your online account's runs are
               saved under</td>
             <td>Your device</td>
@@ -354,8 +355,8 @@ export default function ClimbBrosPrivacy() {
         an hour if your game closes), the tips and the opening stories you have seen, what your player
         wears, your best climb of each day's tower and each day's mountain, the Ascensions you have
         unlocked, the achievements you have earned and how far you are towards the others (enemies
-        beaten, metres climbed, coins collected and the like), when the game last asked you for a
-        rating, how often it has and whether it may ask again, a random number that identifies this
+        beaten, metres climbed, coins collected and the like), your rating reminder settings,
+        a random number that identifies this
         installation of the game to the others' games, and, from version 1.1.1, the number your online
         account's runs are saved under, so that the game finds them before you are online and after that
         account changes.
@@ -507,9 +508,9 @@ export default function ClimbBrosPrivacy() {
         sends nothing by itself.
       </p>
       <p>
-        <strong>Rate the game</strong>, in the game's Settings, and a short card the menu may show after
-        a climb that went well (three times at most) open the game's page on Google Play or, on iPhone,
-        the App Store. The game sends nothing; a rating or review you leave there is handled by Google
+        <strong>Rate the game</strong> in Settings opens the game's page on Google Play or, on iPhone,
+        the App Store. On Android only, a card in the menu may also offer that link after a good climb
+        (three times at most). The game sends nothing; a rating or review you leave there is handled by Google
         or Apple under its own policies, and the game never learns whether you left one.
       </p>
       <p>
