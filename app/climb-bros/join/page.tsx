@@ -29,7 +29,7 @@ export default function ClimbBrosJoin() {
 
       <h2>Don't have the game yet?</h2>
       <p>
-        Climb Bros is in development for Android phones. Read more on{" "}
+        Climb Bros is in development for Android phones and iPhone. Read more on{" "}
         <a href="/climb-bros">the game's page</a>.
       </p>
 

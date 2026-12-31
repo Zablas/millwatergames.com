@@ -40,13 +40,13 @@ export default function ClimbBrosHome() {
       <p>
         Climb alone, or with up to three friends: a friend who goes down can be helped up, and a ghost
         can float back to life. Play together on the same Wi-Fi, online with friends by a code, or with
-        anyone through Quick join. Playing online uses Epic Online Services, and Sign in with Google if
-        you choose it, under the <a href="/climb-bros/terms">terms for playing online</a>.
+        anyone through Quick join. Playing online uses Epic Online Services, and on Android Sign in with
+        Google if you choose it, under the <a href="/climb-bros/terms">terms for playing online</a>.
       </p>
 
       <h2>Platforms</h2>
       <p>
-        Climb Bros is in development for Android phones.
+        Climb Bros is in development for Android phones and iPhone.
       </p>
 
       <h2>Privacy</h2>

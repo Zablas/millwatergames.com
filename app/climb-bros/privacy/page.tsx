@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 // Climb Bros' privacy policy. Its URL is registered in Google Cloud (OAuth branding), and goes in
-// Play Console too (privacy policy; Data safety's delete-account URL is #delete).
+// Play Console and App Store Connect too (privacy policy; Data safety's delete-account URL is #delete).
 // Whenever what the game stores, sends or asks for changes, update this page and its date.
 export const metadata: Metadata = {
   title: "Climb Bros — Privacy Policy",
@@ -13,12 +13,13 @@ export default function ClimbBrosPrivacy() {
   return (
     <main>
       <h1>Privacy Policy — Climb Bros</h1>
-      <p className="meta">Last updated: 22 December 2026</p>
+      <p className="meta">Last updated: 31 December 2026</p>
 
       <p className="lead">
-        Climb Bros is a climbing game for one to four players, published by Millwater Games. This
-        policy explains what information the game captures, how it is used, who it is shared with,
-        how long it is kept, and what you can do about it.
+        Climb Bros is a climbing game for one to four players on Android and iPhone, published by
+        Millwater Games. This policy explains what information the game captures, how it is used, who
+        it is shared with, how long it is kept, and what you can do about it. Where the game works
+        differently on iPhone, this policy says so.
       </p>
 
       <h2>The short version</h2>
@@ -26,25 +27,32 @@ export default function ClimbBrosPrivacy() {
         The game has no servers and no analytics of its own, shows no ads and sells nothing inside the
         game. Until you open <strong>Play online</strong> or an invite to a game, it sends nothing to us
         or to Epic Games; once you have, it stays signed in to Epic until you close the game, even while
-        you play alone. Google Play Games starts with the game, and sends Google what is described
-        below, most of it only if you are signed in to it. Played with friends on the same network, the
-        game also sends what it needs to their devices.
+        you play alone. On Android, Google Play Games starts with the game, and sends Google what is
+        described below, most of it only if you are signed in to it. On iPhone, the game uses Apple's
+        Game Center and iCloud instead, if you are signed in to them. Played with friends on the same
+        network, the game also sends what it needs to their devices.
       </p>
       <p>
         When you open <strong>Play online</strong>, the game signs you in to Epic Online Services, run by
         Epic Games, which it also uses to find the other players and to connect to them. It does so with
-        an anonymous ID that Epic creates for your device, or, if you choose <em>Sign in with Google</em>,
-        with your Google account, so that you are the same player on any device. Google, Epic and the
-        players in your game then receive the information described below. We never sell it.
+        an anonymous ID that Epic creates for your device, or, on Android, if you choose{" "}
+        <em>Sign in with Google</em>, with your Google account, so that you are the same player on any
+        Android device. On iPhone it is always the anonymous ID. Epic, the players in your game and, if
+        you sign in with it, Google then receive the information described below. We never sell it.
       </p>
       <p>
         In an online game you can <strong>talk</strong> to the other players: while you hold TALK, your
-        voice goes live, through Epic, to the players in your game. Once you have allowed the
-        microphone, it can stay on for as long as you are in an online game, and your phone may show
-        that it is in use, but what it picks up is sent only while you hold TALK. Nothing is recorded.
-        If you use <strong>Google Play Games</strong>, the achievements you earn, your climbs of today's
-        tower and today's mountain, and your saved progress go to it, under your Play Games profile, so
-        your progress can follow you to another phone.
+        voice goes live, through Epic, to the players in your game. On Android, once you have allowed
+        the microphone, it can stay on for as long as you are in an online game, and your phone may show
+        that it is in use, but what it picks up is sent only while you hold TALK. On iPhone the
+        microphone is open only while you hold TALK. Nothing is recorded.
+      </p>
+      <p>
+        If you use <strong>Google Play Games</strong> on Android, the achievements you earn, your climbs of
+        today's tower and today's mountain, and your saved progress go to it, under your Play Games
+        profile, so your progress can follow you to another phone. On iPhone, your achievements and those
+        climbs go to <strong>Game Center</strong>, and your progress is saved in your own{" "}
+        <strong>iCloud</strong>.
       </p>
       <p>
         With <strong>Quick join</strong> you can also play with people you don't know: they see your
@@ -70,9 +78,9 @@ export default function ClimbBrosPrivacy() {
           report, with the reason you choose; and anything you write to us by email, your feedback
           included.</li>
         <li><strong>What you say:</strong> in an online game, your voice, picked up by your device's
-          microphone, which the game asks your permission for the first time you hold TALK. Once
-          allowed, the microphone can stay on for as long as you are in an online game, but what it
-          picks up is sent only while you hold TALK.</li>
+          microphone, which the game asks your permission for the first time you hold TALK. On Android,
+          once allowed, the microphone can stay on for as long as you are in an online game, but what it
+          picks up is sent only while you hold TALK. On iPhone it is open only while you hold TALK.</li>
         <li><strong>What the game records as you play:</strong> your saved runs, your settings, the tips
           and the opening stories you have seen, what your player wears, your best climb of each day's
           tower and each day's mountain, the Ascensions you have unlocked, the achievements you have
@@ -82,16 +90,21 @@ export default function ClimbBrosPrivacy() {
           installation of the game keeps.</li>
         <li><strong>What other players report:</strong> other players can report you, choosing a reason,
           in the same way, or by writing to us.</li>
-        <li><strong>What Google gives the game when you sign in:</strong> with <em>Sign in with Google</em>,
+        <li><strong>What Google gives the game when you sign in</strong> (on Android)<strong>:</strong> with <em>Sign in with Google</em>,
           a sign-in token that identifies your Google account and includes your name, email address and a
           link to your profile picture.</li>
-        <li><strong>What Google Play Games tells the game:</strong> if you use Play Games on your device,
+        <li><strong>What Google Play Games tells the game</strong> (on Android)<strong>:</strong> if you use Play Games on your device,
           whether you are signed in to it, and the progress the game saved there. The game asks Play
           Games for nothing else about you.</li>
+        <li><strong>What Apple tells the game</strong> (on iPhone)<strong>:</strong> whether you are signed in to
+          Game Center, the ID it gives you for our games, and which of this game's achievements you
+          already have there; whether your iPhone is signed in to iCloud, with a token that stands for
+          the account and doesn't say whose it is; and the progress the game saved in iCloud. The game
+          doesn't receive your Apple Account's name or email address.</li>
         <li><strong>What is gathered automatically from your device:</strong> by Epic Online Services,
           from when you open Play online until you close the game, your IP address, to connect you, and
-          basic technical data about how its services work, such as error codes; and by Google Play
-          Games, analytics and diagnostics about how it works.</li>
+          basic technical data about how its services work, such as error codes; and, on Android, by
+          Google Play Games, analytics and diagnostics about how it works.</li>
       </ul>
 
       <h2>How information is used</h2>
@@ -102,19 +115,24 @@ export default function ClimbBrosPrivacy() {
           recognise you, so that you get your place and your things back if your game closes during a
           run; and the code of the last online game you were in lets you get back into it, for an hour
           after you were last in it.</li>
-        <li><strong>To sign you in:</strong> the Google sign-in token is passed to Epic Online Services,
+        <li><strong>To sign you in:</strong> if you sign in with Google, the sign-in token is passed to Epic Online Services,
           which checks it and signs you in to your Climb Bros account. The name in it is not used: your
           player name is the one you type.</li>
         <li><strong>To talk:</strong> while you hold TALK, your voice goes to the other players in your
           game, who hear it from where your player stands.</li>
         <li><strong>For achievements and the daily leaderboards:</strong> the achievements you earn are
           kept on your device and, with your times on today's tower and today's mountain, sent to
-          Google Play Games if you are signed in to it.</li>
+          Google Play Games (on Android) or Game Center (on iPhone) if you are signed in to it.</li>
         <li><strong>To keep your progress in the cloud:</strong> if you are signed in to Google Play
-          Games, your achievements and how far you are towards the others, the Ascensions you have
+          Games (on Android) or iCloud (on iPhone), your achievements and how far you are towards the others, the Ascensions you have
           unlocked, your best climb of each day's tower and each day's mountain, the tips and the
           opening stories you have seen, your player name and your outfit are saved with your Play
-          Games account, so they follow you to another phone. A run in progress stays on its device.</li>
+          Games account or in your iCloud, so they follow you to another phone of the same kind. A run
+          in progress stays on its device.</li>
+        <li><strong>To keep two people's progress apart</strong> (on iPhone)<strong>:</strong> the game notes on your
+          iPhone which Game Center player and which iCloud account its progress belongs to, and keeps a
+          random mark beside the progress in iCloud, so that nothing is sent to somebody else's account
+          unless you ask for it.</li>
         <li><strong>To keep online play civil:</strong> the players you block are kept on your device, so
           that you don't hear them, see them by their character instead of their name, and are not put
           in their games by Quick join, and so that your games turn them away. We read the reports
@@ -123,7 +141,7 @@ export default function ClimbBrosPrivacy() {
           asks Epic whether your account has such a restriction.</li>
         <li><strong>To ask you for a rating three times at most:</strong> your device keeps when the game
           last asked, how often it has, and that it should not ask again once you opened its page on
-          Google Play or told it so.</li>
+          Google Play or the App Store, or told it so.</li>
         <li><strong>To read what you write to us,</strong> and to answer you.</li>
       </ul>
       <p>
@@ -149,12 +167,18 @@ export default function ClimbBrosPrivacy() {
               services.</td>
           </tr>
           <tr>
-            <td><strong>Google</strong></td>
+            <td><strong>Google</strong> (on Android)</td>
             <td>Your sign-in, when you choose Sign in with Google. If you are signed in to Google Play
               Games, the achievements you earn, your times on today's tower and today's mountain, and
               your saved progress. Play Games also collects analytics and diagnostics of its own.</td>
             <td>To sign you in; to keep your achievements and your progress, and show the daily
               leaderboards; and for Google to keep Play Games stable and improve it.</td>
+          </tr>
+          <tr>
+            <td><strong>Apple</strong> (on iPhone)</td>
+            <td>If you are signed in to Game Center, the achievements you earn and your times on today's
+              tower and today's mountain. If you are signed in to iCloud, your saved progress.</td>
+            <td>To keep your achievements and your progress, and show the daily leaderboards.</td>
           </tr>
           <tr>
             <td><strong>The other players in your game</strong> (with Quick join, people you may not know)</td>
@@ -169,11 +193,17 @@ export default function ClimbBrosPrivacy() {
               leaderboards of today's tower and today's mountain.</td>
             <td>To compare climbs. Play Games' own settings decide who sees your profile.</td>
           </tr>
+          <tr>
+            <td><strong>Other Game Center players</strong></td>
+            <td>With Game Center, your Game Center nickname and picture and your times, on the
+              leaderboards of today's tower and today's mountain, and the achievements you have earned.</td>
+            <td>To compare climbs. Game Center's own settings decide who sees your profile.</td>
+          </tr>
         </tbody>
       </table>
       <p>
         No one else receives it from the game. When you share the game, rate it or write to us, another
-        app takes over: see <a href="#sharing">Sharing, rating and feedback</a>. Epic's and Google's
+        app takes over: see <a href="#sharing">Sharing, rating and feedback</a>. Epic's, Google's and Apple's
         handling of what they receive is governed by their own privacy policies, linked in the sections
         below.
       </p>
@@ -199,9 +229,11 @@ export default function ClimbBrosPrivacy() {
               the game's storage or uninstall it.</td>
           </tr>
           <tr>
-            <td>The achievements you have earned and how far you are towards the others</td>
+            <td>The achievements you have earned and how far you are towards the others; on iPhone, also
+              which Game Center player and iCloud account they belong to</td>
             <td>Your device</td>
-            <td>Until you clear the game's storage or uninstall it.</td>
+            <td>Until you clear the game's storage or uninstall it. The copy in the cloud stays: see
+              below.</td>
           </tr>
           <tr>
             <td>Your voice</td>
@@ -246,7 +278,9 @@ export default function ClimbBrosPrivacy() {
               note that you did</td>
             <td>Your device</td>
             <td>Until you use <em>Forget this account</em> (the game then makes a new ID), clear the game's
-              storage or uninstall it.</td>
+              storage or uninstall it. On iPhone, until you use <em>Forget this account</em> or{" "}
+              <em>Delete this account</em>: the iPhone keeps the ID when the game is deleted, and the game
+              finds it again if you install it again.</td>
           </tr>
           <tr>
             <td>Your IP address and the basic technical data that Epic gathers, and the analytics and
@@ -260,6 +294,18 @@ export default function ClimbBrosPrivacy() {
             <td>Google, under your Play Games profile</td>
             <td>Until you delete your Play Games profile. The daily leaderboards start afresh each day;
               their weekly and all-time views keep your best.</td>
+          </tr>
+          <tr>
+            <td>Your achievements and times on today's tower and today's mountain in Game Center</td>
+            <td>Apple, under your Game Center profile</td>
+            <td>As Apple keeps your Game Center data, under its privacy policy. The daily leaderboards
+              start afresh each day.</td>
+          </tr>
+          <tr>
+            <td>Your saved progress in iCloud</td>
+            <td>Apple, in your own iCloud account</td>
+            <td>For as long as it is in your iCloud. It stays when you delete the game, and comes back if
+              you install it again.</td>
           </tr>
           <tr>
             <td>A game's details</td>
@@ -285,7 +331,7 @@ export default function ClimbBrosPrivacy() {
 
       <h2>How information is protected</h2>
       <p>
-        What your device sends to Epic, to Google and to the other players of an online game is encrypted
+        What your device sends to Epic, to Google, to Apple and to the other players of an online game is encrypted
         on its way. A game on the same network is not: what it sends goes straight between your devices,
         so play it on a network you trust. What the game keeps on your device is in its own storage,
         which other apps can't read.
@@ -320,17 +366,24 @@ export default function ClimbBrosPrivacy() {
         account), until you use <em>Forget this account</em>, clear the game's storage or uninstall it.
       </p>
       <p>
+        On iPhone the game also keeps the ID that Game Center gives you for our games, a token that stands
+        for your iCloud account and the mark it left in that iCloud, to know whose progress is on the
+        iPhone.
+      </p>
+      <p>
         None of this contains your email address, phone number, location, contacts or photos.
-        Uninstalling the game deletes it.
+        Uninstalling the game deletes it, with two exceptions on iPhone: the progress saved in your
+        iCloud, and the anonymous ID that Epic made, which the iPhone keeps until you use{" "}
+        <em>Forget this account</em> or <em>Delete this account</em>.
       </p>
 
       <h2>Signing in with Google</h2>
       <p>
-        Signing in with Google is your choice: online play works without it. When you sign in, Google
+        Signing in with Google is on Android only, and it is your choice: online play works without it. When you sign in, Google
         gives the game a sign-in token. It identifies your Google account and includes your name, email
         address and a link to your profile picture. The game uses it for one thing only: it passes
         the token to Epic Online Services, which checks it and signs you in to your Climb Bros account
-        there, the same account on any device. It does not use your name: your player name is the one
+        there, the same account on any Android device. It does not use your name: your player name is the one
         you type.
       </p>
       <p>
@@ -342,7 +395,8 @@ export default function ClimbBrosPrivacy() {
         and never shared except with Epic, as described here, to sign you in.
       </p>
       <p>
-        Without Google, the game signs in with an anonymous ID that Epic creates for your device.
+        Without Google, and always on iPhone, the game signs in with an anonymous ID that Epic creates for
+        your device. No Apple sign-in is involved: the game receives no name or email address from Apple.
       </p>
 
       <h2>Epic Online Services</h2>
@@ -401,7 +455,7 @@ export default function ClimbBrosPrivacy() {
 
       <h2>Google Play Games</h2>
       <p>
-        If you use Google Play Games on your device, it signs you in by itself as the game starts (or
+        If you use Google Play Games on your Android device, it signs you in by itself as the game starts (or
         when you ask it to, from the game's Achievements or Leaderboards page). The game then sends Play
         Games the achievements you earn, your progress (above) and, when you reach the top of today's
         tower or today's mountain, your time. Play Games shows the achievements under your Play Games
@@ -410,13 +464,35 @@ export default function ClimbBrosPrivacy() {
         about you except whether you are signed in, and for the progress it saved for you.
       </p>
       <p>
-        Google's Play Games software is part of the game and starts with it. By itself it also collects
+        Google's Play Games software is part of the game on Android and starts with it. By itself it also collects
         analytics and diagnostics, which Google uses to keep it stable and to improve it.
       </p>
       <p>
         Google's handling of this information is governed by the{" "}
         <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Who sees your Play
         Games profile, and deleting it, are in the Play Games app's settings.
+      </p>
+
+      <h2 id="apple">Game Center and iCloud</h2>
+      <p>
+        On iPhone the game uses Apple's <strong>Game Center</strong> instead of Google Play Games. If you are
+        signed in to Game Center in your iPhone's settings, it signs you in as the game starts; if you
+        are not, Apple may ask you to. The game then sends Game Center the achievements you earn and,
+        when you reach the top of today's tower or today's mountain, your time. Game Center shows them
+        under your Game Center profile, and your times on the leaderboards of today's tower and today's
+        mountain, where other players see your nickname, picture and time.
+      </p>
+      <p>
+        Your progress is saved in your own <strong>iCloud</strong>, if your iPhone is signed in to it: your
+        achievements and how far you are towards the others, the Ascensions you have unlocked, your best
+        climb of each day's tower and each day's mountain, the tips and the opening stories you have
+        seen, your player name and your outfit. It follows you to another iPhone with the same Apple
+        Account. We can't see it. A run in progress stays on its iPhone.
+      </p>
+      <p>
+        Apple's handling of this information is governed by the{" "}
+        <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. Who sees your Game Center
+        profile is in your iPhone's Game Center settings.
       </p>
 
       <h2 id="sharing">Sharing, rating and feedback</h2>
@@ -426,15 +502,15 @@ export default function ClimbBrosPrivacy() {
       </p>
       <p>
         <strong>Share the game</strong>, in the game's Settings, opens your device's share sheet with a
-        short text and the game's Google Play address. <strong>INVITE A FRIEND</strong>, in an online
+        short text and the game's address on Google Play or, on iPhone, the App Store. <strong>INVITE A FRIEND</strong>, in an online
         game, opens it with a link that holds that game's code. You choose where they go; the game
         sends nothing by itself.
       </p>
       <p>
         <strong>Rate the game</strong>, in the game's Settings, and a short card the menu may show after
-        a climb that went well (three times at most) open the game's page on Google Play. The game sends
-        nothing; a rating or review you leave there is handled by Google Play under Google's policies,
-        and the game never learns whether you left one.
+        a climb that went well (three times at most) open the game's page on Google Play or, on iPhone,
+        the App Store. The game sends nothing; a rating or review you leave there is handled by Google
+        or Apple under its own policies, and the game never learns whether you left one.
       </p>
       <p>
         <strong>Send feedback</strong>, in the game's Settings, opens an email to us in your own mail
@@ -442,7 +518,8 @@ export default function ClimbBrosPrivacy() {
         tell what you were playing on; you see all of it and choose whether to send it. If you do, we
         receive your email address and what you wrote, and use them only to read your feedback and
         reply. <strong>Delete this account</strong>, on the game's page Your account, opens an email in
-        the same way, with your account's ID in it. We use it only to delete the account and to tell you
+        the same way, with your account's ID in it (on iPhone, once it has taken the account off your
+        iPhone). We use it only to delete the account and to tell you
         so, and keep it for a year as the record that we did.
       </p>
 
@@ -463,14 +540,23 @@ export default function ClimbBrosPrivacy() {
 
       <h2>Permissions</h2>
       <p>
-        Climb Bros requests internet and network-state access (to play together), vibration for haptic
+        On Android, Climb Bros requests internet and network-state access (to play together), vibration for haptic
         feedback (which you can turn off in the pause menu), and the microphone and audio settings for
         voice chat. The microphone is asked for the first time you hold TALK in an online game. Once
         allowed, it can stay on for as long as you are in an online game, but what it picks up is sent
         only while you hold TALK. You can refuse it, or take the permission back in your phone's
         settings, and still hear the others; turning voice chat off in the pause menu stops both talking
-        and hearing. The game does not request access to your location, camera, contacts, photos or
-        files.
+        and hearing.
+      </p>
+      <p>
+        On iPhone, the game asks for the microphone the first time you hold TALK in an online game, and
+        opens it only while you hold TALK. It also asks for access to your local network before you play
+        with others: it lets devices on the same network connect directly. You can refuse either, or
+        change your answer in your iPhone's <em>Settings → Privacy &amp; Security</em>. Without the local
+        network you can still play online, but not with <em>On this network</em>.
+      </p>
+      <p>
+        On neither does the game request access to your location, camera, contacts, photos or files.
       </p>
 
       <h2>Children</h2>
@@ -485,7 +571,10 @@ export default function ClimbBrosPrivacy() {
         <strong>To delete your Climb Bros account</strong> and the data tied to it, open Play together,
         Play online and Your account in the game (from version 1.1.1), and press{" "}
         <strong>Delete this account</strong>. That opens an email to us in your own mail app, with your
-        account's ID in it, which is how we find the account. Or write to{" "}
+        account's ID in it, which is how we find the account: send it. On iPhone the game first asks
+        whether you are sure and takes the account off your iPhone at once, so nothing can sign in to it
+        there again; the email is what has us delete the rest at Epic, and the game copies its words in
+        case no draft opens. Or write to{" "}
         <a href="mailto:millwatergames@gmail.com?subject=Delete%20my%20Climb%20Bros%20account">millwatergames@gmail.com</a>{" "}
         yourself, with the subject “Delete my Climb Bros account” and that ID, which the same page of
         the game shows. We delete the account within one month and tell you when it is done.
@@ -495,7 +584,7 @@ export default function ClimbBrosPrivacy() {
         the ID and we will tell you how to find it.
       </p>
       <p>
-        Once you have sent us the ID, press <em>Forget this account</em> on every device you play on: you
+        On Android, once you have sent us the ID, press <em>Forget this account</em> on every device you play on: you
         go on with a new account there; the old one can't be used online while it is being deleted. Until
         then, don't press it, and don't clear the game's storage or uninstall the game, because the ID is
         lost with them. If you no longer have it, but had signed in with Google and have not forgotten
@@ -505,11 +594,11 @@ export default function ClimbBrosPrivacy() {
       </p>
       <p>
         <em>Forget this account</em>, on the same page (in an earlier version, on the page Play online),
-        takes your Google account and this device off the account at once, but doesn't delete it. What
+        takes this device, and your Google account if you signed in with it, off the account at once, but doesn't delete it. What
         else you can delete, and what stays, is listed here:
       </p>
       <ul>
-        <li><strong>On your device:</strong> uninstall the game, or clear its storage in your device's app settings.</li>
+        <li><strong>On your device:</strong> uninstall the game, or, on Android, clear its storage in your device's app settings. On iPhone, press <em>Delete this account</em> or <em>Forget this account</em> first if you have played online: the anonymous ID that Epic made stays on the iPhone otherwise.</li>
         <li><strong>Your Climb Bros account at Epic:</strong> email us, as above, and we will have it deleted. <em>Forget this account</em> unlinks your Google account from your Climb Bros account ID and removes the device's anonymous ID; the game then makes a new anonymous ID and a new account, with your player name and no link to your Google account, so that you can go on playing online. If you signed in with Google, Google may ask you to choose that account first; if you close that window, nothing changes.</li>
         <li><strong>Online games:</strong> Epic removes a game's details when it closes.</li>
         <li><strong>The players you block:</strong> the game's settings unblock everyone.</li>
@@ -519,6 +608,12 @@ export default function ClimbBrosPrivacy() {
           deleted the account, and then delete it.</li>
         <li><strong>Google Play Games:</strong> your achievements, times and saved progress are part of
           your Play Games profile; delete it in the Play Games app's settings.</li>
+        <li><strong>iCloud:</strong> your saved progress is in your own iCloud, where we can't reach it, and
+          stays when you delete the game. If your iPhone lists Climb Bros among the apps in its iCloud
+          settings, you can delete it there; for anything else Apple keeps for you, see{" "}
+          <a href="https://privacy.apple.com">privacy.apple.com</a>.</li>
+        <li><strong>Game Center:</strong> Apple keeps your achievements and times; its Data and Privacy page,{" "}
+          <a href="https://privacy.apple.com">privacy.apple.com</a>, says what you can do with them.</li>
         <li><strong>Google:</strong> remove Climb Bros' access to your Google account at{" "}
           <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
         <li><strong>Other players' devices:</strong> a run you played together stays saved on the devices of the others who played it, with your player name and number in it, as part of their own game, until it ends. A player who blocked you keeps your Climb Bros account ID and the name you had until they unblock you.</li>
@@ -528,7 +623,7 @@ export default function ClimbBrosPrivacy() {
       <p>
         If you are in the European Economic Area or the United Kingdom, the GDPR gives you rights over
         your personal data, including access, correction, erasure, restriction, portability and
-        objection. To use them, contact us. For what Google or Epic hold, you can also contact them
+        objection. To use them, contact us. For what Google, Apple or Epic hold, you can also contact them
         directly. You have the right to complain to your national data protection authority.
       </p>
 

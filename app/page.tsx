@@ -35,7 +35,7 @@ export default function Home() {
         <div>
           <h3><a href="/climb-bros">Climb Bros</a></h3>
           <p>A cartoon climbing game for one to four friends: a new tower every run.</p>
-          <p className="muted">In development for Android phones · <a href="/climb-bros/privacy">Privacy policy</a></p>
+          <p className="muted">In development for Android phones and iPhone · <a href="/climb-bros/privacy">Privacy policy</a></p>
         </div>
       </div>
 
