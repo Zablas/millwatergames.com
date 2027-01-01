@@ -101,7 +101,7 @@ export default function ClimbBrosPrivacy() {
           already have there; whether your iPhone is signed in to iCloud, with a token that stands for
           the account and doesn't say whose it is; and the progress the game saved in iCloud. The game
           doesn't receive your Apple Account's name or email address. It also checks play restrictions
-          and, where applicable, asks Apple for an age range as described below.</li>
+          as described below.</li>
         <li><strong>What is gathered automatically from your device:</strong> by Epic Online Services,
           from when you open Play online until you close the game, your IP address, to connect you, and
           basic technical data about how its services work, such as error codes; and, on Android, by
@@ -475,21 +475,12 @@ export default function ClimbBrosPrivacy() {
         Games profile, and deleting it, are in the Play Games app's settings.
       </p>
 
-      <h2>Age range and play settings on iPhone</h2>
+      <h2>Play settings on iPhone</h2>
       <p>
-        At startup the game checks whether Apple's regional age features apply. Where they do, it
-        asks Apple for an age range, not a birth date. The game uses the answer on your iPhone to
-        decide which play options to offer. It does not save the range or send it to us, Epic or
-        other players. If the range is under 13 or the check cannot be completed, the game does
-        not start online play with Epic. You can still climb solo.
-      </p>
-      <p>
-        The game also checks Apple's multiplayer and communication restrictions. A multiplayer
+        The game checks Apple's multiplayer and communication restrictions. A multiplayer
         restriction turns off both online and local network games. If only communication is
-        restricted, you can play without voice, messages or pings. The same chat limits apply
-        on your local network if you are under 13 or the age check could not be completed.
-        When chat is off for these reasons, the game uses a random climber name instead of your
-        chosen name. It keeps the number for that name in your local settings so you can rejoin.
+        restricted, you can play without voice, messages or pings. When chat is off, the game
+        uses a random climber name instead of your chosen name. It keeps the number for that name in your local settings so you can rejoin.
       </p>
 
       <h2 id="apple">Game Center and iCloud</h2>
